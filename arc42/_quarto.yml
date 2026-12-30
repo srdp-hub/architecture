@@ -2,6 +2,14 @@ project:
   type: book
   output-dir: ../_site
 
+website:
+  announcement:
+    icon: exclamation-triangle
+    dismissable: false
+    content: "This architecture document has been deprecated. It is superseded by the documentation of SRDP which is available at [https://docs.srdphub.com](https://docs.srdphub.com)."
+    type: warning
+    position: above-navbar
+
 book:
   title: "SRDP architecture"
   author:
